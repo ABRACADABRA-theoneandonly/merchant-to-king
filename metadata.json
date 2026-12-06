@@ -1,0 +1,6 @@
+{
+  "name": "The Merchant's Compass",
+  "description": "An episodic action-adventure platformer across ancient temple ruins, treacherous mountain cliffs, dark whispering forests, and pirate-ruled seas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
